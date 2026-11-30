@@ -1,6 +1,27 @@
+# Misimi Sanni
 
+**Electrical & Computer Engineering | Princeton University '28**
 
-<!---
-msanni15/msanni15 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+My interests lie in computer architecture, digital hardware design, 
+and hardware–software co-design, with an emphasis on FPGA 
+development and RTL design.
+
+### Technical Interests
+
+FPGA · RTL Design · ASIC Design · Verification · Computer Architecture
+
+### Languages & Tools
+
+`Verilog` `Python` `Vivado` `Git`
+
+### Selected Projects
+
+**[Prediction Market Forecasting](https://github.com/msanni15/ece473-pm-social)**
+
+Computational research investigating information flow between external
+data sources and prediction markets across 66 NBA games, using
+reproducible data pipelines and time-series modelling.
+
+---
+
+[Email](mailto:ms0881@princeton.edu)
