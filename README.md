@@ -30,6 +30,6 @@ reproducible data pipelines and time-series modelling.
 
 ---
 
-`[Email](mailto:ms0881@princeton.edu)`
+[Email](mailto:ms0881@princeton.edu)
 [LinkedIn](https://www.linkedin.com/in/misimi-sanni/)
 [Portfolio](https://misimisanni.framer.website/)
