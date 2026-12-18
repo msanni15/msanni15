@@ -16,6 +16,12 @@ FPGA · RTL Design · ASIC Design · Verification · Computer Architecture
 
 ### Selected Projects
 
+**[Vision-Based Autonomous Flight](https://github.com/msanni15/vision-based-autonomous-flight)**
+
+Vision-based autonomous navigation for a Crazyflie quadrotor using imitation learning, convolutional neural networks and object detection to navigate an indoor obstacle course.
+
+`Python` `PyTorch` `Computer Vision` `Imitation Learning` `Robotics`
+
 **[Prediction Market Forecasting](https://github.com/msanni15/ece473-pm-social)**
 
 Computational research investigating information flow between external
